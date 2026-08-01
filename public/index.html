@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LanDrop — share files instantly over your local network. No cloud. No accounts." />
+  <title>LanDrop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <span class="logo">⬡ LanDrop</span>
+      <span class="tagline">Local file sharing</span>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Error banner -->
+    <div id="error-banner" class="error-banner hidden" role="alert">
+      <span id="error-text"></span>
+      <button id="error-close" class="error-close" aria-label="Dismiss error">✕</button>
+    </div>
+
+    <!-- Drop zone -->
+    <section class="drop-section" aria-label="Upload files">
+      <div id="drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="Drop files here or tap to browse">
+        <input type="file" id="file-input" multiple hidden />
+        <div class="drop-icon">↑</div>
+        <p class="drop-primary">Drag files here or <span class="drop-link">tap to browse</span></p>
+        <p class="drop-secondary">Multiple files supported</p>
+      </div>
+
+      <!-- Upload progress list -->
+      <ul id="upload-progress-list" class="upload-progress-list" aria-label="Upload progress" aria-live="polite"></ul>
+    </section>
+
+    <!-- File list -->
+    <section class="files-section" aria-label="Uploaded files">
+      <div class="files-header">
+        <h2 class="files-title">Files</h2>
+        <button id="refresh-btn" class="refresh-btn" aria-label="Refresh file list" title="Refresh">↻</button>
+      </div>
+
+      <ul id="file-list" class="file-list" aria-live="polite">
+        <li class="empty-state" id="empty-state">Loading…</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>Serving on your local network · Auto-refreshes every 5s</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
