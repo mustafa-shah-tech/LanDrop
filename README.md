@@ -1,5 +1,7 @@
 # LanDrop
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white)
+
 A zero-config local network file-sharing server. Run it on any machine, scan the QR code from any phone or device on the same WiFi, and instantly upload or download files — no cloud, no accounts, no fuss.
 
 ---
@@ -7,6 +9,8 @@ A zero-config local network file-sharing server. Run it on any machine, scan the
 ## Quick Start
 
 ```bash
+git clone https://github.com/mustafa-shah-tech/LanDrop.git
+cd LanDrop
 # 1. Install dependencies
 npm install
 
@@ -78,6 +82,10 @@ PORT=8080 npm start
 
 ---
 
+## Usage
+
+Connect both devices to the same trusted Wi-Fi network. Open the displayed LAN URL or scan its QR code, then upload or download files in the browser. Stop the server when finished. Avoid public Wi-Fi and port forwarding.
+
 ## Project Structure
 
 ```
@@ -90,3 +98,7 @@ LanDrop/
 ├── package.json
 └── .gitignore
 ```
+
+## License
+
+[MIT](LICENSE).
